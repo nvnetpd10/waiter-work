@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title><%= title %></title>
+</head>
+<body>
+  <h1><%= message %></h1>
+  <ul>
+    <% items.forEach(item => { %>
+      <li><%= item %></li>
+    <% }) %>
+  </ul>
+  <a href="/about">About Us</a>
+</body>
+</html>
